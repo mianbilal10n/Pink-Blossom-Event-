@@ -1,0 +1,6 @@
+{
+  "name": "Pink Blossom Event",
+  "description": "Luxury wedding, celebration, and floral décor atelier in Faisalabad, Punjab, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
